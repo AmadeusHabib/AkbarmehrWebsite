@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.env.local
+.env*.local
+*.db
+*.db-journal
+dev.db
+prisma/dev.db
+.next
+node_modules
+.git
+.vercel
+*.log
+.DS_Store
